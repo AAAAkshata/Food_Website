@@ -1,16 +1,63 @@
-# React + Vite
+# 🍴 Foodie - A Food Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive food landing page built with React.js. It features a clean and modern design with sections for exploring food, services, testimonials, and contact information.
 
-Currently, two official plugins are available:
+## 🛠️ Technologies Used
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* React.js
+* JavaScript
+* HTML
+* CSS
+* Vite
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* Responsive design
+* Clean and modern UI
+* Navigation bar
+* Food/service sections
+* Testimonials section
+* Contact section
+* Reusable React components
 
-## Expanding the ESLint configuration
+## 🚀 How to Run
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clone the repository.
+2. Open the project folder in VS Code.
+3. Install the dependencies:
+
+```bash
+npm install
+```
+
+4. Start the development server:
+
+```bash
+npm run dev
+```
+
+5. Open the local URL shown in the terminal.
+
+## 📂 Project Structure
+
+```text
+src/
+├── assets/
+├── Components/
+│   ├── About.jsx
+│   ├── Contact.jsx
+│   ├── Footer.jsx
+│   ├── Home.jsx
+│   ├── Navbar.jsx
+│   ├── Testimonials.jsx
+│   └── Work.jsx
+├── App.jsx
+├── App.css
+└── main.jsx
+```
+
+## 👩‍💻 Author
+
+**Akshata**
+
+Built as a React.js project to practice frontend development and responsive UI design.
