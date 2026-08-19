@@ -15,7 +15,7 @@ const Home = () => {
         <div className='home-text-section'>
             <h1 className='primary-heading'>Favourite Food Delivered Hot and Fresh</h1>
             
-            <p className='primary-text'>Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt est beatae quod, animi quia tenetur saepe ipsam, sit sapiente illum aut fuga nulla facere assumenda tempore aliquam? Illum, asperiores ex?</p>
+            <p className='primary-text'>Enjoy your favourite meals delivered hot and fresh to your doorstep. Order delicious food from your favourite restaurants and satisfy your cravings with just a few clicks.</p>
             <button className='secondary-button'>Order Now <FaArrowRight /></button>
         </div>
         <div className='home-image-section'>

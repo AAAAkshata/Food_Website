@@ -8,11 +8,11 @@ const Testimonials = () => {
       <div className='work-section-top'>
         <p className='primary-subheading' >Testimonials</p>
         <h1 className='primary-heading' style={{textAlign:"center"}}>What they are saying</h1>
-        <p className='primary-text'>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ea officia natus, earum quidem quia ipsa aliquam veritatis obcaecati, inventore facilis minus debitis aperiam qui nobis perferendis laboriosam et minima temporibus.</p>
+        <p className='primary-text'>See why our customers love our fresh food and fast delivery.</p>
       </div>
       <div className='testimonials-section-bottom'>
         <img src={profileImg} alt="" />
-        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Asperiores libero adipisci quod unde sequi ipsam commodi impedit eos.</p>
+        <p>Fresh, tasty, and delivered right on time. I loved the delicious food, great quality, and excellent service. I will definitely order again!</p>
         <div className='testimonials-star'>
           <FaStar />
           <FaStar />
@@ -20,7 +20,7 @@ const Testimonials = () => {
           <FaStar />
           <FaStar />
         </div>
-        <h2>John Doe</h2>
+        <h2>David Lee</h2>
       </div>
     </div>
   )

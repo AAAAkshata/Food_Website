@@ -9,17 +9,17 @@ const Work = () => {
     {
       image:meals,
       title:"Peak Meals",
-      text:"Lorem ipsum dolor sit amet, consectetur adipisicing elit. Non at adipisci deleniti perspiciatis, illum nulla veritatis"
+      text:"Choose your favourite meals from our delicious menu."
     },
     {
       image:choose,
       title:"Choose How Often",
-      text:"Lorem ipsum dolor sit amet, consectetur adipisicing"
+      text:"Select when and how often you want your meals delivered."
     },
     {
       image:delivery,
       title:"Fast Delivery",
-      text:"Lorem ipsum dolor sit amet, consectetur adipisicing"
+      text:"Sit back and enjoy fresh, hot meals delivered to your doorstep."
     },
   ]
   return (
@@ -27,7 +27,7 @@ const Work = () => {
       <div className='work-section-top'>
         <p className='primary-subheading' >Work</p>
         <h1 className='primary-heading' style={{textAlign:"center"}}>How It Works</h1>
-        <p className='primary-text'>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ea officia natus, earum quidem quia ipsa aliquam veritatis obcaecati, inventore facilis minus debitis aperiam qui nobis perferendis laboriosam et minima temporibus.</p>
+        <p className='primary-text'>Choose your meals, select your delivery schedule, and enjoy fresh food delivered to your doorstep.</p>
       </div>
       <div className='work-section-bottom'>
         {worlInfo.map((data)=>{

@@ -19,11 +19,11 @@ const About = () => {
   Of A Balanced Diet
 </h1>
         <p className='primary-text'>
-          Lorem ipsum dolor sit amet consectetur adipisicing elit.
+          Fresh, delicious meals delivered hot to your doorstep.
         </p>
 
         <p className='primary-text'>
-          Lorem ipsum dolor sit amet consectetur adipisicing elit.
+          Enjoy your favourite dishes, prepared with care and delivered fresh every time.
         </p>
 
         <div className='about-buttons-container'>
